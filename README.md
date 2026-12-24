@@ -1,6 +1,6 @@
 # PreVita — nutrition tracking with transparent, evidence-based assessment
 
-> **Showcase repository.** This repo contains documentation, screenshots and a few small code samples only.
+> **Showcase repository.** This repo contains documentation and a few small code samples only.
 > The full source code is **private**. © 2026 Youssef Abdelhafeaz Abdelraheem. **All rights reserved.** No licence is granted: you may not copy, modify, redistribute or reuse anything in this repository without written permission.
 
 PreVita is a mobile app (React Native / Expo) that helps a person log meals, see how their intake compares with published dietary reference values, and keep gut-related symptoms and lab results in one place. It works offline first (local SQLite) and calls AI only through authenticated server-side functions.
