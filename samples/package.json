@@ -1,0 +1,9 @@
+{
+  "name": "previta-samples",
+  "private": true,
+  "version": "0.0.0",
+  "description": "Small pure-function samples from the private PreVita project, with their tests.",
+  "scripts": { "test": "jest" },
+  "jest": { "preset": "ts-jest", "testEnvironment": "node", "testMatch": ["<rootDir>/tests/**/*.test.ts"] },
+  "devDependencies": { "@types/jest": "^29.5.14", "jest": "^29.7.0", "ts-jest": "^29.2.5", "typescript": "^5.6.0" }
+}
