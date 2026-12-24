@@ -79,10 +79,6 @@ Not measured: AI extraction accuracy, real-user outcomes, on-device performance,
 
 Solo graduation project. I defined the requirements, made the key product and security decisions, and tested on a real device. Much of the code was written with Claude Code.
 
-## Screenshots
-
-See [`screenshots/`](screenshots/). All images use demo data only.
-
 ## Code samples
 
 [`samples/`](samples/) holds three small, pure modules from the private project with their tests (18 tests):
